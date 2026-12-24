@@ -6,7 +6,7 @@ Un jeu de cuisine en vue subjective, de 1 à 4 joueurs, dans un food truck beauc
 
 ![Le camion, un soir dans la cour du château](images/titre.jpg)
 
-[**Télécharger le jeu (Windows)**](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-windows.zip) · [Nouveautés de la version 1.2](#nouveautés-de-la-version-12) · [Türkçe açıklama](#türkçe)
+[**Télécharger le jeu (Windows)**](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-windows.zip) · [Nouveautés](#nouveautés) · [Türkçe açıklama](#türkçe)
 
 ![Extrait d'une partie à quatre](images/extrait.webp)
 
@@ -19,7 +19,9 @@ Un jeu de cuisine en vue subjective, de 1 à 4 joueurs, dans un food truck beauc
 
 Windows peut afficher « Windows a protégé votre ordinateur », car le jeu n'est pas signé : cliquer sur **Informations complémentaires**, puis **Exécuter quand même**.
 
-**Pour mettre à jour :** télécharger le nouveau zip et l'extraire à la place de l'ancien dossier. La progression et les réglages sont conservés. Toute l'équipe doit avoir la même version, sinon la connexion est refusée.
+**Mises à jour :** le jeu s'en occupe. Au démarrage, il regarde si une nouvelle version est sortie ici ; un clic sur **Mettre à jour**, et il télécharge ce qui a changé (souvent quelques Mo), le vérifie, l'installe, puis redémarre tout seul. La progression, les réglages et les touches sont conservés.
+
+Une version antérieure à la 1.3 se remplace à la main, une dernière fois : télécharger le zip et l'extraire à la place de l'ancien dossier. Les versions 1.2.0 et 1.3.0 jouent ensemble ; avec une version plus ancienne, la connexion est refusée.
 
 ## Jouer entre amis avec Steam
 
@@ -54,29 +56,40 @@ Sans Steam, il reste **Ouvrir en réseau local / IP** (port UDP 24545).
 
 ## Touches
 
-Elles suivent la position des touches : ZQSD sur un clavier français, WASD sur un clavier anglais. **Chacun peut choisir les siennes** dans **Réglages**, page **Touches** (clavier, boutons de la souris ou molette).
-
-![La page Touches des réglages](images/touches.jpg)
+**Un seul clic pour presque tout.** Le clic gauche prend la tomate, la pose, la lave et la coupe : le jeu fait ce qu'il faut là où l'on regarde, et l'écran affiche toujours la bonne touche.
 
 | Touche | Action |
 |---|---|
 | Z Q S D, Maj | se déplacer, se dépêcher |
-| Clic gauche | prendre, poser, garnir, servir ; à la caisse, toucher l'écran |
-| Espace | couper les légumes, trancher la broche |
-| R | rouler le döner, fermer le burger |
-| A (Q sur un clavier anglais) | retourner un steak |
+| Clic gauche | prendre, poser, garnir, servir, laver, couper, trancher la broche, retourner un steak ; à la caisse, toucher l'écran |
+| E | rouler le döner, fermer le burger ; machines : caisse, broche, friteuse, cloche |
 | G | ranger, reposer, remplir ou vider un bac |
-| E | se servir des machines : caisse, broche, friteuse, évier, cloche |
-| Clic droit | maintenir pour viser, relâcher pour lancer |
+| Clic droit | maintenir pour viser, relâcher pour lancer ; les mains vides, reprendre un aliment sans le couper, le laver ni le retourner |
 | F | crier « Chaud devant ! » et passer entre les autres |
 | C | phrases rapides |
 | V | parler dans le micro |
 | Clic molette | montrer un endroit à l'équipe |
 | Tab, Échap | voir l'équipe, ouvrir le menu |
 
-## Nouveautés de la version 1.2
+Elles suivent la position des touches : ZQSD sur un clavier français, WASD sur un clavier anglais.
 
-- **Une touche par geste.** Prendre, couper, rouler, retourner, ranger et allumer ont chacun leur touche : fini le döner refermé par erreur. Toutes se changent dans **Réglages**, page **Touches**.
+**Chacun choisit les siennes** dans **Réglages**, page **Touches** : clavier, boutons de la souris ou molette, deux par geste. La même touche peut servir à autant de gestes qu'on veut. Trois modèles sont prêts : **Conseillé**, **Tout au clic gauche** et **Une touche par geste** (Espace pour couper, R pour rouler, A pour retourner, E pour laver).
+
+![La page Touches des réglages](images/touches.jpg)
+
+## Nouveautés
+
+### Version 1.3
+
+- **Le jeu se met à jour tout seul.** Quand une nouvelle version sort, il le dit au démarrage ; un clic suffit. Un téléchargement coupé reprend là où il s'était arrêté, et rien n'est remplacé tant que la nouvelle version n'a pas été vérifiée.
+- **Moins de touches à retenir.** Le clic gauche sert aussi à laver, à couper et à retourner. Les anciennes touches (Espace, R, A, E) marchent toujours.
+- **La même touche pour plusieurs gestes.** Prendre, poser, laver, couper… chaque geste reçoit la touche de son choix, même si elle sert déjà ailleurs.
+- **Trois modèles de touches prêts à l'emploi**, dans **Réglages**, page **Touches**.
+- **Un double clic ne gâche rien** : un clic de trop ne referme pas le döner et ne reprend pas ce qu'on vient de poser.
+- On peut jouer avec un ami resté en 1.2.0, et les touches déjà personnalisées sont conservées.
+
+### Version 1.2
+
 - **Un seul caissier à la fois.** On s'installe à la caisse avec E, on la quitte avec E. Entre les deux, personne d'autre ne peut toucher à l'écran.
 - **Un vrai stock.** Chaque ingrédient se compte et finit par manquer. On en commande à la caisse, onglet **Livraisons**, même en plein service, ou le soir dans **Provisions**.
 - **Des colis à ranger.** Ils arrivent devant la caisse, en carton ou en cagette, et une flèche montre où les porter.
@@ -98,7 +111,7 @@ Windows 10 ou 11 en 64 bits, une carte graphique compatible Vulkan et 8 Go de m�
 
 **Oyunu açmak:** [zip dosyasını indir](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-windows.zip), klasörün tamamını çıkar, `ChaudDevant.exe` dosyasını aç. Windows « Windows a protégé votre ordinateur » derse **Informations complémentaires**, sonra **Exécuter quand même** düğmesine bas (oyun imzalı olmadığı için çıkar).
 
-**Güncellemek:** yeni zip dosyasını indirip eski klasörün yerine çıkar. İlerleme ve ayarlar silinmez. Herkeste aynı sürüm olmalı, yoksa bağlantı kurulmaz.
+**Güncellemek:** oyun kendisi halleder. Açılışta burada yeni sürüm çıkmış mı diye bakar; **Mettre à jour** düğmesine basınca yalnızca değişen kısımları (çoğu zaman birkaç MB) indirir, denetler, kurar ve kendiliğinden yeniden açılır. İlerleme, ayarlar ve tuşlar silinmez. 1.3'ten eski sürüm son bir kez elle değiştirilir: zip dosyasını indirip eski klasörün yerine çıkar. 1.2.0 ile 1.3.0 birlikte oynayabilir; daha eski sürümle bağlantı kurulmaz.
 
 **Arkadaşlarla oynamak (bedava):**
 
@@ -109,9 +122,18 @@ Windows 10 ou 11 en 64 bits, une carte graphique compatible Vulkan et 8 Go de m�
 
 Steam'de « Spacewar » yazması normaldir: Valve'ın, yayımlanmamış oyunlar için deneme uygulamasıdır.
 
-**1.2 sürümünde yeni:**
+**Tuşlar:** sol tık neredeyse her işi yapar: domatesi alır, koyar, yıkar, keser; köfteyi çevirir, yemeği servis eder. Hangisini yapacağını baktığın yer belirler, ekranda da yazar. E: döneri dür, burgeri kapat, makineler (kasa, döner ocağı, fritöz, zil). G: yerine koy, kabı doldur ya da boşalt. Sağ tık: basılı tutup nişan al, bırakınca fırlat; elin boşken de sebzeyi kesmeden, köfteyi çevirmeden geri al.
 
-- **Her işin kendi tuşu var.** Sol tık: al, koy, ekle, servis et. Boşluk: kes. R: döneri dür, burgeri kapat. Q (Fransız klavyesinde A): köfteyi çevir. G: yerine koy, kabı doldur ya da boşalt. E: makineler (kasa, döner ocağı, fritöz, evye, zil). Hepsi **Réglages**, sonra **Touches** sayfasından değişir.
+**1.3 sürümünde yeni:**
+
+- **Oyun kendini günceller.** Yeni sürüm çıkınca açılışta söyler, tek tık yeter. Yalnızca değişen kısımlar iner; yeni sürüm denetlenmeden hiçbir dosya değişmez.
+- **Aynı tuş birkaç işe verilebilir.** **Réglages**, sonra **Touches** sayfasında herkes her işe istediği tuşu atar: almak, koymak, yıkamak, kesmek aynı tuşta da olur, ayrı tuşlarda da.
+- **Üç hazır düzen var:** **Conseillé** (önerilen), **Tout au clic gauche** (hepsi sol tıkta), **Une touche par geste** (her iş ayrı tuşta: Boşluk kes, R dür, Q çevir, E yıka).
+- **Fazladan bir tık işi bozmaz:** koyduğun şeyi geri almaz, döneri kapatmaz.
+- Değiştirdiğin tuşlar silinmez. 1.2.0'da kalan arkadaşınla da oynayabilirsin.
+
+**1.2 sürümünde gelenler:**
+
 - **Kasayı tek kişi kullanır.** E ile başına geçilir, E ile bırakılır. O sırada başkası karışamaz.
 - **Malzeme bitiyor.** Köfte, domates, lavaş… hepsi sayılı. Kasadaki **Livraisons** sayfasından gün içinde, sonuç ekranındaki **Provisions** sayfasından gün sonunda sipariş verilir.
 - **Koliler kasanın önündeki rafa gelir:** sebzeler tahta kasada, gerisi kartonda. Ok nereye götürüleceğini gösterir.
