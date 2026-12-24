@@ -64,7 +64,7 @@ Ce jeu n'est ni édité, ni approuvé par Valve.
 CIELS ET MATIÈRES : Poly Haven (CC0 1.0, domaine public)
 https://polyhaven.com/license
 
-Ciels     : piazza_bologni, ulmer_muenster, venice_sunset, vignaioli_night, rathaus
+Ciels     : palermo_square, ulmer_muenster, venice_sunset, zwinger_night, rathaus
 Matières  : metal_plate, long_white_tiles, oak_veneer_01, white_maple_veneer, wooden_planks,
             hessian_230, gingham_check, rubber_tiles
 
