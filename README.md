@@ -10,7 +10,7 @@ Un jeu de cuisine en vue subjective, de 1 à 4 joueurs, dans un food truck beauc
 
 ![Extrait d'une partie à quatre](images/extrait.webp)
 
-[Voir la vidéo de présentation](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-video.mp4)
+[Voir la vidéo de présentation](https://github.com/Platen32/chaud-devant/releases/download/v1.2.0/ChaudDevant-video.mp4)
 
 ## Lancer le jeu
 
