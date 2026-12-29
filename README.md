@@ -21,7 +21,7 @@ Windows peut afficher « Windows a protégé votre ordinateur », car le jeu n'e
 
 **Mises à jour :** le jeu s'en occupe. Au démarrage, il regarde si une nouvelle version est sortie ici ; un clic sur **Mettre à jour**, et il télécharge ce qui a changé (souvent quelques Mo), le vérifie, l'installe, puis redémarre tout seul. La progression, les réglages et les touches sont conservés.
 
-Une version antérieure à la 1.3 se remplace à la main, une dernière fois : télécharger le zip et l'extraire à la place de l'ancien dossier. Les versions 1.2.0 et 1.3.0 jouent ensemble ; avec une version plus ancienne, la connexion est refusée.
+Une version antérieure à la 1.3 se remplace à la main, une dernière fois : télécharger le zip et l'extraire à la place de l'ancien dossier. Les versions 1.2.0, 1.3.0 et 1.4.0 jouent ensemble ; avec une version plus ancienne, la connexion est refusée.
 
 ## Jouer entre amis avec Steam
 
@@ -52,6 +52,7 @@ Sans Steam, il reste **Ouvrir en réseau local / IP** (port UDP 24545).
 - **Tout peut brûler** : la viande, le pain, les frites… et le camion.
 - **Dix journées** de plus en plus chargées dans cinq lieux, puis un mode sans fin. Coupures de courant, mouettes, critique masqué, festival sous la pluie.
 - **Une boutique** pour améliorer le camion : plancha XL, troisième panier, couteau électrique…
+- **Un camion à votre goût** : peinture, néon, tenues de la brigade et le nom de votre choix sur l'enseigne, payés avec la caisse.
 - **Voix intégrée**, phrases rapides et repères pour s'organiser. Chacun voit les gestes des autres en direct.
 
 ## Touches
@@ -78,6 +79,16 @@ Elles suivent la position des touches : ZQSD sur un clavier français, WASD sur 
 ![La page Touches des réglages](images/touches.jpg)
 
 ## Nouveautés
+
+### Version 1.4
+
+- **Le style du camion s'achète avec la caisse** : huit peintures, huit tenues, six néons, et le nom de votre choix sur l'enseigne. On essaie avant d'acheter, et toute la brigade le voit. Dans le camion, Échap, **Style du camion**, ou le soir, onglet **Style**.
+- **Plus fluide** : les saccades en début de journée et à l'ouverture des menus ont été traquées une par une, et la résolution s'ajuste à la fréquence de l'écran.
+- **Plus beau** : lumière du camion recalculée, reflets sur l'inox, nuits moins jaunes.
+- **Plus doux** : tous les sons ont été adoucis.
+- On peut jouer avec un ami resté en 1.2.0 ou en 1.3.0 ; il voit le camion rouge d'origine.
+
+![Le style du camion : peinture, tenues, néon et enseigne](images/style.jpg)
 
 ### Version 1.3
 
@@ -111,7 +122,7 @@ Windows 10 ou 11 en 64 bits, une carte graphique compatible Vulkan et 8 Go de m�
 
 **Oyunu açmak:** [zip dosyasını indir](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-windows.zip), klasörün tamamını çıkar, `ChaudDevant.exe` dosyasını aç. Windows « Windows a protégé votre ordinateur » derse **Informations complémentaires**, sonra **Exécuter quand même** düğmesine bas (oyun imzalı olmadığı için çıkar).
 
-**Güncellemek:** oyun kendisi halleder. Açılışta burada yeni sürüm çıkmış mı diye bakar; **Mettre à jour** düğmesine basınca yalnızca değişen kısımları (çoğu zaman birkaç MB) indirir, denetler, kurar ve kendiliğinden yeniden açılır. İlerleme, ayarlar ve tuşlar silinmez. 1.3'ten eski sürüm son bir kez elle değiştirilir: zip dosyasını indirip eski klasörün yerine çıkar. 1.2.0 ile 1.3.0 birlikte oynayabilir; daha eski sürümle bağlantı kurulmaz.
+**Güncellemek:** oyun kendisi halleder. Açılışta burada yeni sürüm çıkmış mı diye bakar; **Mettre à jour** düğmesine basınca yalnızca değişen kısımları (çoğu zaman birkaç MB) indirir, denetler, kurar ve kendiliğinden yeniden açılır. İlerleme, ayarlar ve tuşlar silinmez. 1.3'ten eski sürüm son bir kez elle değiştirilir: zip dosyasını indirip eski klasörün yerine çıkar. 1.2.0, 1.3.0 ve 1.4.0 birlikte oynayabilir; daha eski sürümle bağlantı kurulmaz.
 
 **Arkadaşlarla oynamak (bedava):**
 
@@ -124,7 +135,14 @@ Steam'de « Spacewar » yazması normaldir: Valve'ın, yayımlanmamış oyunlar 
 
 **Tuşlar:** sol tık neredeyse her işi yapar: domatesi alır, koyar, yıkar, keser; köfteyi çevirir, yemeği servis eder. Hangisini yapacağını baktığın yer belirler, ekranda da yazar. E: döneri dür, burgeri kapat, makineler (kasa, döner ocağı, fritöz, zil). G: yerine koy, kabı doldur ya da boşalt. Sağ tık: basılı tutup nişan al, bırakınca fırlat; elin boşken de sebzeyi kesmeden, köfteyi çevirmeden geri al.
 
-**1.3 sürümünde yeni:**
+**1.4 sürümünde yeni:**
+
+- **Karavanın görünüşü kasadaki parayla alınır:** sekiz boya, sekiz aşçı kıyafeti, altı neon ve tabelaya istediğin ad. Almadan önce denenir, bütün takım görür. Karavanda Échap, **Style du camion**; gün sonunda **Style** sekmesi.
+- **Daha akıcı:** gün başındaki ve menülerdeki takılmalar giderildi; çözünürlük ekranın hızına göre ayarlanıyor.
+- **Daha güzel, daha yumuşak:** karavanın ışığı yeniden hesaplandı, geceler artık sarı değil, bütün sesler yumuşatıldı.
+- 1.2.0 ya da 1.3.0'da kalan arkadaşınla da oynayabilirsin; o karavanı eski kırmızı hâliyle görür.
+
+**1.3 sürümünde gelenler:**
 
 - **Oyun kendini günceller.** Yeni sürüm çıkınca açılışta söyler, tek tık yeter. Yalnızca değişen kısımlar iner; yeni sürüm denetlenmeden hiçbir dosya değişmez.
 - **Aynı tuş birkaç işe verilebilir.** **Réglages**, sonra **Touches** sayfasında herkes her işe istediği tuşu atar: almak, koymak, yıkamak, kesmek aynı tuşta da olur, ayrı tuşlarda da.
