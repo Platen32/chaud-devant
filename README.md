@@ -21,7 +21,7 @@ Windows peut afficher « Windows a protégé votre ordinateur », car le jeu n'e
 
 **Mises à jour :** le jeu s'en occupe. Au démarrage, il regarde si une nouvelle version est sortie ici ; un clic sur **Mettre à jour**, et il télécharge ce qui a changé (souvent quelques Mo), le vérifie, l'installe, puis redémarre tout seul. La progression, les réglages et les touches sont conservés.
 
-Une version antérieure à la 1.3 se remplace à la main, une dernière fois : télécharger le zip et l'extraire à la place de l'ancien dossier. Les versions 1.2.0, 1.3.0 et 1.4.0 jouent ensemble ; avec une version plus ancienne, la connexion est refusée.
+Une version antérieure à la 1.3 se remplace à la main, une dernière fois : télécharger le zip et l'extraire à la place de l'ancien dossier. Les versions 1.2.0 à 1.4.1 jouent ensemble ; avec une version plus ancienne, la connexion est refusée.
 
 ## Jouer entre amis avec Steam
 
@@ -46,7 +46,7 @@ Sans Steam, il reste **Ouvrir en réseau local / IP** (port UDP 24545).
 
 - **La carte grandit jour après jour** : du döner et rien d'autre le premier jour, puis les sauces, les frites, les nuggets, les burgers… Ce qui n'est pas encore à la carte n'est pas dans le camion.
 - **Il faut tenir le stock** : quand les steaks ou les tomates viennent à manquer, on en commande à la caisse, et les colis arrivent sur la tablette une vingtaine de secondes plus tard. Encore faut-il les ranger.
-- **Tout se paie** : ce qui finit à la poubelle ou par terre est retiré de la recette du jour.
+- **La maladresse se paie** : ce qui tombe par terre est retiré de la recette du jour. Jeter à la poubelle ne coûte rien, mais le stock, lui, diminue.
 - **Il faut servir chaud** : une minute après la cuisson, c'est froid. Le client prend quand même son plat, mais il se fait rembourser les deux tiers du prix.
 - **Les clients n'attendent pas éternellement** : le visage au-dessus de leur tête passe du vert au rouge, puis ils s'en vont.
 - **Tout peut brûler** : la viande, le pain, les frites… et le camion.
@@ -122,7 +122,7 @@ Windows 10 ou 11 en 64 bits, une carte graphique compatible Vulkan et 8 Go de m�
 
 **Oyunu açmak:** [zip dosyasını indir](https://github.com/Platen32/chaud-devant/releases/latest/download/ChaudDevant-windows.zip), klasörün tamamını çıkar, `ChaudDevant.exe` dosyasını aç. Windows « Windows a protégé votre ordinateur » derse **Informations complémentaires**, sonra **Exécuter quand même** düğmesine bas (oyun imzalı olmadığı için çıkar).
 
-**Güncellemek:** oyun kendisi halleder. Açılışta burada yeni sürüm çıkmış mı diye bakar; **Mettre à jour** düğmesine basınca yalnızca değişen kısımları (çoğu zaman birkaç MB) indirir, denetler, kurar ve kendiliğinden yeniden açılır. İlerleme, ayarlar ve tuşlar silinmez. 1.3'ten eski sürüm son bir kez elle değiştirilir: zip dosyasını indirip eski klasörün yerine çıkar. 1.2.0, 1.3.0 ve 1.4.0 birlikte oynayabilir; daha eski sürümle bağlantı kurulmaz.
+**Güncellemek:** oyun kendisi halleder. Açılışta burada yeni sürüm çıkmış mı diye bakar; **Mettre à jour** düğmesine basınca yalnızca değişen kısımları (çoğu zaman birkaç MB) indirir, denetler, kurar ve kendiliğinden yeniden açılır. İlerleme, ayarlar ve tuşlar silinmez. 1.3'ten eski sürüm son bir kez elle değiştirilir: zip dosyasını indirip eski klasörün yerine çıkar. 1.2.0 ile 1.4.1 arasındaki sürümler birlikte oynayabilir; daha eski sürümle bağlantı kurulmaz.
 
 **Arkadaşlarla oynamak (bedava):**
 
